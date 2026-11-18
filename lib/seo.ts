@@ -30,6 +30,6 @@ export const siteMetadata: Metadata = {
   robots: { index: true, follow: true },
   // Código de verificação do Search Console (método "Tag HTML", propriedade por prefixo de URL)
   verification: {
-    google: 'BFte7YFUa9nh_5dYqy9L5jw--Qhl2rT0Qs2yXHaL9nU',
+    google: 'P0M6F8vay_WttM17THihUyH8g909Nv0zkZyCIU3kFbk',
   },
 };
