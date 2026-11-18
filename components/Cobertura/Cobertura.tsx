@@ -13,7 +13,6 @@ const NAV_LINKS = [
   { href: "#pedido", label: "Pedido rápido" },
   { href: "#servicos", label: "Serviços" },
   { href: "#parcerias", label: "Lojas parceiras" },
-  { href: "#area", label: "Área de entrega" },
   { href: "#contacto", label: "Contactos" },
 ];
 
@@ -23,7 +22,7 @@ const linkClass =
 const Footer = () => {
 
   return (
-    <footer className="bg-[#111827] text-white select-none" >
+    <footer id="contacto" className="bg-[#111827] text-white select-none" >
       {/* Colunas */}
       <div className="mx-auto grid w-full max-w-7xl gap-12 px-6 py-14 md:px-10 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
         <div>
