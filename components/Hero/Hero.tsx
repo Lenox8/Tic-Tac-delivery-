@@ -13,12 +13,12 @@ const Hero = () => {
   return (
     <div className="mx-auto flex w-full max-w-7xl flex-1 flex-col justify-center px-6 py-12 md:px-10 lg:py-20">
       <div className="max-w-2xl">
-        <p className="inline-flex items-center gap-2 rounded-full bg-[#FACC15] px-4 py-3 text-sm font-semibold text-black">
+        <p className="inline-flex items-center gap-2 rounded-full bg-[#FACC15] px-4 py-2 text-sm font-semibold text-black">
           <MapPin className="size-4" aria-hidden="true" />
-          Matola e arredores
+          Na Matola e arredores
         </p>
 
-        <h1 className="mt-6 text-6xl font-black italic leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
+        <h1 className="mt-6 text-5xl font-black italic leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
           Entregamos até si,{" "}
           <span className="text-[#FACC15]">num Tic-Tac.</span>
         </h1>

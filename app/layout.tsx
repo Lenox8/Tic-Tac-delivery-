@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Poppins } from "next/font/google";
 import "./globals.css";
+import { siteMetadata } from "@/lib/seo";
 
 // Configurar a fonte para o corpo do texto
 const inter = Inter({
@@ -17,14 +18,11 @@ const poppins = Poppins({
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  title: "Tic Tac Entregasa",
-  description: "Receba documentos, produtos pelo Tic Tac Entregas na cidade da Matola",
-};
+export const metadata = siteMetadata
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="pt" className={`${inter.variable} ${poppins.variable}`}>
+    <html lang="pt-MZ" className={`${inter.variable} ${poppins.variable}`}>
       <body className="font-sans bg-gray-50 text-gray-900 antialiased">
         {children}
       </body>

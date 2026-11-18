@@ -15,4 +15,8 @@ export const BAIRROS = [
   "Machava",
   "Tchumene",
   "Matola Rio",
+  "T3",
+  "Khongolote",
+  "Zona Verde",
+  "Malhanpsene",
 ] as const;
