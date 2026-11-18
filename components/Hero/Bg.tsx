@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Navigation from "../Navbar/Navigation";
 import Hero from "./Hero";
-import stafetaImg from "@/public/EstafetaMotoboy.webp";
+import stafetaImg from "@/public/EstafetaMotoboy2.webp";
 
 const Bg = () => {
   return (
